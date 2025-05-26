@@ -7,7 +7,7 @@ Score video with recording by Vladimir Ashkenazy: [1st mvt](https://www.youtube.
 ## Overview
 |   file_name    |measures|labels|standard|annotators|reviewers|
 |----------------|-------:|-----:|--------|----------|---------|
-|beethoven_no04_2|      90|     0|        |          |         |
+|beethoven_no04_2|      90|    17|        |          |         |
 
 
 *Overview table automatically updated using [ms3](https://ms3.readthedocs.io/).*
