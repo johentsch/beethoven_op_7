@@ -568,7 +568,7 @@
             </Chord>
           </voice>
         </Measure>
-      <Measure>
+      <Measure len="2/4">
         <voice>
           <Chord>
             <durationType>quarter</durationType>
@@ -601,6 +601,14 @@
           <Rest>
             <durationType>eighth</durationType>
             </Rest>
+          <BarLine>
+            <visible>0</visible>
+            </BarLine>
+          </voice>
+        </Measure>
+      <Measure len="1/4">
+        <irregular>1</irregular>
+        <voice>
           <Rest>
             <dots>1</dots>
             <durationType>eighth</durationType>
@@ -7695,7 +7703,7 @@
             </Chord>
           </voice>
         </Measure>
-      <Measure>
+      <Measure len="2/4">
         <voice>
           <Chord>
             <durationType>quarter</durationType>
@@ -7716,9 +7724,9 @@
           <Rest>
             <durationType>eighth</durationType>
             </Rest>
-          <Rest>
-            <durationType>quarter</durationType>
-            </Rest>
+          <BarLine>
+            <visible>0</visible>
+            </BarLine>
           </voice>
         <voice>
           <Chord>
@@ -7733,6 +7741,15 @@
           <Rest>
             <durationType>eighth</durationType>
             </Rest>
+          </voice>
+        </Measure>
+      <Measure len="1/4">
+        <voice>
+          <Rest>
+            <durationType>quarter</durationType>
+            </Rest>
+          </voice>
+        <voice>
           <Rest>
             <durationType>quarter</durationType>
             </Rest>
